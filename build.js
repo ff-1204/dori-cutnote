@@ -21,6 +21,12 @@ const out =
   '<!doctype html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n' +
   '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n' +
   '<meta name="description" content="전체 스토리, 화풍, 캐릭터를 정해 스토리보드와 컷별 프롬프트를 만드는 AI 숏폼 애니메이션 제작 노트">\n' +
+  '<meta property="og:type" content="website">\n' +
+  '<meta property="og:title" content="도리 컷노트">\n' +
+  '<meta property="og:description" content="이야기 한 줄을 컷으로, 컷을 AI 애니메이션 프롬프트로">\n' +
+  '<meta property="og:url" content="https://ff-1204.github.io/dori-cutnote/">\n' +
+  '<meta property="og:image" content="https://ff-1204.github.io/dori-cutnote/og.png">\n' +
+  '<meta name="twitter:card" content="summary_large_image">\n' +
   head +
   "</head>\n<body>\n" +
   body +
