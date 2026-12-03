@@ -41,13 +41,18 @@ body{background:var(--bg) radial-gradient(var(--dotc) 1px,transparent 1.3px) 0 0
 .layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
 .side{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);display:flex;flex-direction:column;gap:16px;min-width:0}
 .side .stepper{position:static}
-.side header,.wrap>section>div:first-child{min-height:5.25rem;display:flex;flex-direction:column;justify-content:center}
-.side h1{font-size:2.3rem;white-space:nowrap}
+.side header,.wrap>section>div:first-child{height:6rem;display:flex;flex-direction:column;justify-content:flex-start}
+.side h1{font-size:2.3rem;white-space:nowrap;line-height:1;margin-top:1.2rem}
+.wrap>section>div:first-child>h2{line-height:1;margin-top:calc(1.8rem - 1px);white-space:nowrap}
+.wrap>section>div:first-child>.sub{margin-top:.4rem}
 @media (max-width:860px){
   .side{display:contents}
   .side .stepper{position:sticky}
-  .side header,.wrap>section>div:first-child{min-height:0}
-  .side h1{font-size:2.5rem}
+  .side header,.wrap>section>div:first-child{height:auto}
+  .wrap>section>div:first-child>h2{white-space:normal}
+  .side h1{font-size:2.5rem;line-height:1.15;margin-top:0}
+  .wrap>section>div:first-child>h2{line-height:1.25;margin-top:0}
+  .wrap>section>div:first-child>.sub{margin-top:0}
 }
 .wrap{display:flex;flex-direction:column;gap:36px;min-width:0}
 h1{font-family:var(--display);font-size:2.5rem;font-weight:400;line-height:1.15;margin:0;letter-spacing:.01em}
